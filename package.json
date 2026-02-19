@@ -1,0 +1,17 @@
+{
+  "name": "ibm-code-engine-app-config-vibe-roast",
+  "version": "1.0.0",
+  "description": "Gen Z vibe-or-roast app using IBM Cloud App Configuration feature flags, deployable to IBM Code Engine.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check src/appConfig.js && node --check src/sentences.js"
+  },
+  "keywords": [
+    "ibm-cloud",
+    "code-engine",
+    "app-configuration",
+    "feature-flags"
+  ],
+  "license": "MIT"
+}
