@@ -1,6 +1,4 @@
-# Vibe or Roast ⚡ (IBM Code Engine + App Configuration)
-
-A tiny Gen Z web app that reads an IBM Cloud App Configuration feature flag called `show_seven` and decides the page mood:
+# Vibe or Roast (IBM Code Engine + App Configuration)
 
 - `show_seven = true` → **Mood: Vibe** (pink + pretty)
 - `show_seven = false` → **Mood: Roast** (red + spicy)
