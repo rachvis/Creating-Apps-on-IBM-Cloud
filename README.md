@@ -1,5 +1,7 @@
 # Vibe or Roast (IBM Code Engine + App Configuration)
 
+Note: I used quite a few AI tools to generate the code on this repo, took me iterations of prompts with WCA and Codex
+
 - `show_seven = true` → **Mood: Vibe** (pink + pretty)
 - `show_seven = false` → **Mood: Roast** (red + spicy)
 
